@@ -2,3 +2,4 @@ emotion-env/
 test.py
 dataset/
 node_modules/
+.env
